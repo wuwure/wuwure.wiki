@@ -1,5 +1,5 @@
-2018年4月1日色天堂最新地址：# wuwure.in.net## 	
-# wuwure.ren## 
+2018年4月1日色天堂最新地址：
+# wuwure.ren  wuwure.in.net ##
 
 请 Ctrl+D 收藏这个页面。如果发现打不开或者被跳转的情况，请联系及时wuwurecc@gmail.com
 
